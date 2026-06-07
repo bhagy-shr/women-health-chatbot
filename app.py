@@ -1,9 +1,9 @@
 import os
-import streamlit as st
-from sentence_transformers import SentenceTransformer
-from pinecone import Pinecone
-from groq import Groq
-from dotenv import load_dotenv
+import streamlit as st # type: ignore
+from sentence_transformers import SentenceTransformer # type: ignore
+from pinecone import Pinecone # type: ignore
+from groq import Groq # type: ignore
+from dotenv import load_dotenv # type: ignore
 
 load_dotenv()
 

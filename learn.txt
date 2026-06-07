@@ -6,6 +6,7 @@
           pinecone             →  store & search vectors
         python-dotenv          →  keep API keys safe
 
-ui-ux groq as llm and 
+    *groq as llm and streamlit for ui/ux*
 
+    
     

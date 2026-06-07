@@ -1,8 +1,8 @@
 import os
 import json
-from sentence_transformers import SentenceTransformer
-from pinecone import Pinecone
-from dotenv import load_dotenv
+from sentence_transformers import SentenceTransformer # type: ignore
+from pinecone import Pinecone # type: ignore
+from dotenv import load_dotenv # type: ignore
 
 load_dotenv()
 
