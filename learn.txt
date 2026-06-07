@@ -1,0 +1,11 @@
+
+    requests + beautifulsoup4  →  scrape & clean articles
+           tiktoken            →  measure token counts
+          langchain            →  chunk the clean text
+      hugging face             →  convert chunks to vectors
+          pinecone             →  store & search vectors
+        python-dotenv          →  keep API keys safe
+
+ui-ux groq as llm and 
+
+    

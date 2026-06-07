@@ -1,0 +1,67 @@
+[
+  {
+    "question": "What are the symptoms of PCOS?",
+    "expected": "pcos.md",
+    "score_256": 0.7056,
+    "correct_256": "✅",
+    "top3_256": "✅",
+    "score_512": 0.6501,
+    "correct_512": "✅",
+    "top3_512": "✅",
+    "score_1024": 0.6275,
+    "correct_1024": "✅",
+    "top3_1024": "✅"
+  },
+  {
+    "question": "What are the phases of the menstrual cycle?",
+    "expected": "menstrual_cycle.md",
+    "score_256": 0.7225,
+    "correct_256": "✅",
+    "top3_256": "✅",
+    "score_512": 0.7225,
+    "correct_512": "✅",
+    "top3_512": "✅",
+    "score_1024": 0.7225,
+    "correct_1024": "✅",
+    "top3_1024": "✅"
+  },
+  {
+    "question": "What does vaginal discharge color indicate?",
+    "expected": "vaginal_discharge.md",
+    "score_256": 0.8231,
+    "correct_256": "✅",
+    "top3_256": "✅",
+    "score_512": 0.7898,
+    "correct_512": "✅",
+    "top3_512": "✅",
+    "score_1024": 0.7898,
+    "correct_1024": "✅",
+    "top3_1024": "✅"
+  },
+  {
+    "question": "When does a girl get her first period?",
+    "expected": "first_period.md",
+    "score_256": 0.6311,
+    "correct_256": "✅",
+    "top3_256": "✅",
+    "score_512": 0.6836,
+    "correct_512": "✅",
+    "top3_512": "✅",
+    "score_1024": 0.6836,
+    "correct_1024": "✅",
+    "top3_1024": "✅"
+  },
+  {
+    "question": "What causes PMS?",
+    "expected": "pms_symptoms.md",
+    "score_256": 0.6774,
+    "correct_256": "✅",
+    "top3_256": "✅",
+    "score_512": 0.6774,
+    "correct_512": "✅",
+    "top3_512": "✅",
+    "score_1024": 0.6718,
+    "correct_1024": "✅",
+    "top3_1024": "✅"
+  }
+]
